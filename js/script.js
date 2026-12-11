@@ -363,7 +363,7 @@
       restartRotation();
     };
 
-    fetch("reviews.json?v=e3ff9b0")
+    fetch("reviews.json?v=20261210")
       .then((response) => response.ok ? response.json() : [])
       .then(renderReviews)
       .catch((error) => console.error("Unable to load published reviews.", error));
